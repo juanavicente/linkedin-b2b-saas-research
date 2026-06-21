@@ -1,0 +1,102 @@
+# Central registry for all 10 experts.
+# This is the single source of truth — scripts/build_sources_table.py
+# regenerates research/sources.md's table from this file, so the two
+# never drift out of sync.
+#
+# Fields marked "DRAFT (unverified)" are general-knowledge guesses about
+# well-known public figures, NOT verified facts. They exist only so the
+# scaffold isn't 100% empty — every one of them must be confirmed or
+# corrected before this repo is considered "real data," per the
+# never-fabricate requirement. Fields marked TODO need a URL from you;
+# I have no safe default for those.
+
+experts:
+  - slug: justin-welsh
+    name: Justin Welsh
+    company: "DRAFT (unverified): The Saturday Solopreneur / solo consultant"
+    expertise: "DRAFT (unverified): LinkedIn personal branding, solopreneurship, cohort-based courses"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: lara-acosta
+    name: Lara Acosta
+    company: "DRAFT (unverified): personal brand / ghostwriting agency"
+    expertise: "DRAFT (unverified): LinkedIn personal branding, ghostwriting"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: amanda-natividad
+    name: Amanda Natividad
+    company: "DRAFT (unverified): SparkToro"
+    expertise: "DRAFT (unverified): audience-first marketing, content strategy"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: dave-gerhardt
+    name: Dave Gerhardt
+    company: "DRAFT (unverified): Exit Five"
+    expertise: "DRAFT (unverified): B2B SaaS marketing, brand, community"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: chris-walker
+    name: Chris Walker
+    company: "DRAFT (unverified): formerly Refine Labs; founder of a newer venture — TITLE/COMPANY MAY HAVE CHANGED, needs confirmation"
+    expertise: "DRAFT (unverified): B2B demand generation, go-to-market strategy"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: ross-simmonds
+    name: Ross Simmonds
+    company: "DRAFT (unverified): Foundation Marketing"
+    expertise: "DRAFT (unverified): content distribution, content repurposing"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: gaetano-dinardi
+    name: Gaetano DiNardi
+    company: "TODO — uncertain of current company, needs confirmation"
+    expertise: "DRAFT (unverified): SaaS SEO, demand generation"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: devin-reed
+    name: Devin Reed
+    company: "DRAFT (unverified): The Reeder / Stacked Marketer-adjacent — needs confirmation"
+    expertise: "DRAFT (unverified): B2B content strategy, sales enablement storytelling"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: katelyn-bourgoin
+    name: Katelyn Bourgoin
+    company: "DRAFT (unverified): Customer Camp"
+    expertise: "DRAFT (unverified): customer research, buyer psychology"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
+
+  - slug: april-dunford
+    name: April Dunford
+    company: "DRAFT (unverified): Ambient Strategy"
+    expertise: "DRAFT (unverified): product positioning, messaging"
+    linkedin_url: TODO
+    website_url: TODO
+    youtube_url: TODO
+    why_selected: TODO
