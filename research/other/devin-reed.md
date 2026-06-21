@@ -1,13 +1,22 @@
 ---
 expert: Devin Reed
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Devin Reed — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Newsletter
+**The Reeder**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+https://www.thereeder.co/
+
+Newsletter focused on B2B content strategy, executive branding, and LinkedIn growth.
+
+---
+
+## Podcast / Interview
+**Dreamdata – How to Build a Revenue-First B2B Content Engine**
+
+https://dreamdata.io/blog/how-to-build-a-revenue-first-b2b-content-engine
+
+Interview discussing content systems and revenue-driven marketing.

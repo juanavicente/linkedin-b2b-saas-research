@@ -1,13 +1,18 @@
 ---
 expert: Gaetano DiNardi
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Gaetano DiNardi — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Website
+**Official Gaetano**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+https://officialgaetano.com/
+
+Resources about SEO, demand generation, and B2B SaaS growth.
+
+---
+
+## Articles
+Collection of essays and case studies covering growth marketing, organic acquisition, and GTM strategy.

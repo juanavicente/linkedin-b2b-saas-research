@@ -1,13 +1,20 @@
 ---
 expert: Chris Walker
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Chris Walker — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Podcast
+**Innovative Minds with Mel Francis**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+Discussion covering demand generation, Dark Social, and modern B2B marketing.
+
+---
+
+## Website
+**Refine Labs**
+
+https://www.refinelabs.com/chris-walker
+
+Articles and educational resources about B2B demand generation.

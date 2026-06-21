@@ -1,13 +1,31 @@
 ---
 expert: Justin Welsh
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Justin Welsh — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Newsletter
+**The Saturday Essay / Justin Welsh Newsletter**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+https://www.justinwelsh.me/newsletter/reverse-engineering-linkedin-success
+
+Justin Welsh shares long-form insights about LinkedIn growth, audience building, solopreneurship, and content systems based on his own experiments.
+
+---
+
+## Article
+**How to Grow on LinkedIn in 2026**
+
+https://www.justinwelsh.me/article/linkedin-guide-2026
+
+A practical guide explaining his current LinkedIn strategy, including content formats, profile optimization, and engagement habits.
+
+---
+
+## Third-party Analysis
+**Josh Spector – How Justin Welsh Actually Uses LinkedIn Right Now**
+
+https://joshspector.com/justin-welsh-linkedin-system/
+
+Independent analysis of Justin Welsh's publishing habits and content workflow.

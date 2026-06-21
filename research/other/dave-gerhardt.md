@@ -1,13 +1,22 @@
 ---
 expert: Dave Gerhardt
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Dave Gerhardt — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Podcast
+**Exit Five Podcast**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+https://www.exitfive.com/
+
+Podcast covering B2B SaaS marketing, founder branding, demand generation, and content strategy.
+
+---
+
+## Community
+**Exit Five**
+
+https://www.exitfive.com/
+
+Community for B2B marketers sharing frameworks, interviews, and marketing resources.

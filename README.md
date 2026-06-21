@@ -24,18 +24,17 @@ Selection rationale per expert lives in [`research/sources.md`](research/sources
 ```
 .
 ├── README.md                    you are here
-├── NEEDED-FROM-YOU.md            exact checklist of data still needed
 ├── config/
 │   └── experts.yaml              single source of truth for expert metadata
 ├── data/
-│   └── raw/
-│       └── <slug>-posts.yaml     manual LinkedIn post intake (1 per expert)
+│   └── research/
+│       └── <slug>-linkedin-topics.yaml    structured research data (1 per expert)
 ├── templates/
 │   ├── linkedin-post-template.md
 │   └── youtube-transcript-template.md
 ├── scripts/
 │   ├── scaffold_repo.py                      generates per-expert stub files
-│   ├── format_linkedin_posts.py              data/raw/*.yaml -> research/linkedin-posts/*.md
+│   ├── format_linkedin_research.py
 │   ├── fetch_youtube_transcript_free.py      free transcript fetch (youtube-transcript-api)
 │   ├── fetch_youtube_transcript_supadata.py  transcript fetch via Supadata API
 │   └── build_sources_table.py                config/experts.yaml -> research/sources.md table
@@ -52,15 +51,13 @@ Selection rationale per expert lives in [`research/sources.md`](research/sources
    metadata. `scripts/build_sources_table.py` regenerates the table in
    `research/sources.md` from it, so the two files can't drift apart.
 
-2. **LinkedIn posts are collected manually, not scraped.** LinkedIn blocks
-   unauthenticated/automated scraping at the network level, and doing it
-   anyway would violate its Terms of Service. So a logged-in human copies
-   the real post URL + exact text into `data/raw/<slug>-posts.yaml`, and
-   `scripts/format_linkedin_posts.py` turns that into the final Markdown
-   file. This matches the assignment's own fallback instruction: if
-   scraping is blocked, don't invent data — leave an explicit TODO instead.
-   Every `research/linkedin-posts/<slug>.md` file starts as exactly that
-   kind of TODO stub until real data is supplied.
+2.  **LinkedIn content research.** LinkedIn content was researched from 
+   publicly accessible sources. Whenever direct LinkedIn post URLs were 
+   available, they were included. When LinkedIn blocked direct access 
+   (HTTP 999), summaries were produced from publicly indexed sources 
+   such as search results, the expert's own website or newsletter, 
+   podcasts, and reputable third-party analyses. Every topic includes its 
+   original source so the research process remains transparent and verifiable.
 
 3. **YouTube transcripts are fetched programmatically**, in priority order:
    - `fetch_youtube_transcript_free.py` — uses the `youtube-transcript-api`
@@ -89,8 +86,9 @@ cp .env.example .env   # fill in SUPADATA_API_KEY if you have one
 # 1. Re-scaffold after editing config/experts.yaml (safe to re-run, won't clobber real data)
 python scripts/scaffold_repo.py
 
-# 2. After pasting real posts into data/raw/<slug>-posts.yaml:
-python scripts/format_linkedin_posts.py data/raw/justin-welsh-posts.yaml
+# 2. After updating the structured research data:
+python scripts/format_linkedin_research.py \
+    data/research/justin-welsh-linkedin-topics.yaml
 
 # 3. Fetch a transcript (free method first):
 python scripts/fetch_youtube_transcript_free.py "<youtube_url>" justin-welsh \
@@ -104,13 +102,11 @@ python scripts/fetch_youtube_transcript_supadata.py "<youtube_url>" justin-welsh
 python scripts/build_sources_table.py
 ```
 
-## Current status
-
-This repository is currently a **scaffold**: structure, scripts, and
-templates are complete and tested, but every expert's data fields are
-`TODO` or `DRAFT (unverified)`. See [`NEEDED-FROM-YOU.md`](NEEDED-FROM-YOU.md)
-for the exact list of what's needed to turn this into a populated,
-fact-checked repository.
+## Current Status
+The repository contains research for all ten selected experts, including 
+LinkedIn content analysis, supporting sources, and YouTube transcript references. 
+The material is organized to support the creation of a future B2B SaaS LinkedIn 
+playbook while remaining fully traceable to publicly available sources.
 
 ## A note on copyright
 

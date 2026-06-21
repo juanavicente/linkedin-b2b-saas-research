@@ -1,13 +1,22 @@
 ---
 expert: April Dunford
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # April Dunford — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Website
+**April Dunford**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+https://www.aprildunford.com/
+
+Articles and frameworks on positioning, messaging, and B2B product marketing.
+
+---
+
+## Book
+**Obviously Awesome**
+
+https://www.aprildunford.com/
+
+Foundational resource on product positioning and category creation.

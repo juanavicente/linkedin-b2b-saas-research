@@ -1,13 +1,22 @@
 ---
 expert: Lara Acosta
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Lara Acosta — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Podcast
+**Creator Science Podcast #241 – Lara Acosta**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+https://podcast.creatorscience.com/lara-acosta/
+
+Discussion about LinkedIn growth, creator business, and audience building.
+
+---
+
+## Blog
+**MagicPost – How to Write Like Lara Acosta**
+
+https://magicpost.in/blog/how-to-write-like-lara-acosta
+
+Analysis of Lara Acosta's LinkedIn writing style and content structure.

@@ -1,13 +1,22 @@
 ---
 expert: Katelyn Bourgoin
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Katelyn Bourgoin — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Podcast
+**Forward Obsessed – Why Buyer Psychology Is the Real Growth Hack**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+https://www.forwardobsessed.com/episodes/katelyn-bourgoin
+
+Discussion on buyer psychology, messaging, and customer research.
+
+---
+
+## Newsletter
+**Why We Buy**
+
+https://learnwhywebuy.com/
+
+Educational resources about customer psychology and product messaging.

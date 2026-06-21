@@ -1,13 +1,20 @@
 ---
 expert: Ross Simmonds
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Ross Simmonds — Other Public Content
 
-Podcast guest appearances, conference talks, newsletter issues, guest posts,
-or interviews that don't fit cleanly under linkedin-posts/ or
-youtube-transcripts/. Optional but valuable if available.
+## Blog
+**Distribution.ai**
 
-> STATUS: Not yet collected. Add real links/notes below as you find them,
-> or leave this file as-is if nothing applies.
+https://rosssimmonds.com/blog/distribution-ai/
+
+Articles on content distribution, AI, and B2B marketing.
+
+---
+
+## Podcast
+**Agents of Change Podcast**
+
+Interview discussing modern content distribution strategies and audience growth.

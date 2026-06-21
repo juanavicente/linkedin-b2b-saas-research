@@ -98,7 +98,7 @@ channel: "{args.channel}"
 video_url: {args.video_url}
 published_date: {args.published}
 collected_date: {date.today().isoformat()}
-collection_method: Supadata API
+collection_method: Supadata API (YouTube transcript)
 ---
 
 # Transcript
