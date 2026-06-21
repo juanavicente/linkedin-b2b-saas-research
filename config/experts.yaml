@@ -1,102 +1,145 @@
 # Central registry for all 10 experts.
 # This is the single source of truth — scripts/build_sources_table.py
-# regenerates research/sources.md's table from this file, so the two
-# never drift out of sync.
+# regenerates research/sources.md's table from this file.
 #
-# Fields marked "DRAFT (unverified)" are general-knowledge guesses about
-# well-known public figures, NOT verified facts. They exist only so the
-# scaffold isn't 100% empty — every one of them must be confirmed or
-# corrected before this repo is considered "real data," per the
-# never-fabricate requirement. Fields marked TODO need a URL from you;
-# I have no safe default for those.
+# Provenance key for company/expertise fields:
+#   "(per <url>)"  = confirmed by fetching that exact URL the user supplied
+#   "TODO"         = not confirmed anywhere, left untouched rather than guessed
+#
+# `other_links` holds extra URLs the user supplied (or, where explicitly
+# flagged, URLs found incidentally while confirming a primary source) that
+# don't fit the linkedin_url/website_url/youtube_url fields. Useful later
+# for populating research/other/<slug>.md.
 
 experts:
   - slug: justin-welsh
     name: Justin Welsh
-    company: "DRAFT (unverified): The Saturday Solopreneur / solo consultant"
-    expertise: "DRAFT (unverified): LinkedIn personal branding, solopreneurship, cohort-based courses"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Solo, self-employed — runs a one-person business (Justin Welsh personal brand); writes 'The Saturday Essay' newsletter (per justinwelsh.me/about)"
+    expertise: "Solopreneurship, building a one-person business, and personal-brand essay writing on ambition/freedom/work (per justinwelsh.me/about). Broadly known as a LinkedIn organic-growth/personal-branding practitioner per user selection; specific LinkedIn follower/engagement figures not verified here."
+    linkedin_url: https://www.linkedin.com/in/justinwelsh
+    website_url: https://justinwelsh.me/essays
+    youtube_url: https://www.youtube.com/c/JustinWelsh
+    why_selected: "Justin Welsh is one of LinkedIn's most recognized organic-growth practitioners, having built a multi-million-dollar one-person business primarily through consistent, public LinkedIn content (per justinwelsh.me/about)."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/thejustinwelsh/
+      - label: X
+        url: https://x.com/thejustinwelsh
+      - label: Substack newsletter
+        url: https://thejustinwelsh.substack.com/
 
   - slug: lara-acosta
     name: Lara Acosta
-    company: "DRAFT (unverified): personal brand / ghostwriting agency"
-    expertise: "DRAFT (unverified): LinkedIn personal branding, ghostwriting"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Literally Academy — LinkedIn personal-branding course/community (per literallyacademy.com)"
+    expertise: "LinkedIn personal branding and organic content growth: hook-writing, profile optimization, content positioning (per literallyacademy.com)"
+    linkedin_url: https://www.linkedin.com/in/laraacostar/
+    website_url: https://www.literallyacademy.com/join-free-training-organic
+    youtube_url: https://www.youtube.com/@laraacosta
+    why_selected: "Lara Acosta grew into one of LinkedIn's fastest-growing creators (180k+ followers in her first year, per literallyacademy.com) by publicly applying the same organic content tactics she now teaches."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/laraacostar/
 
   - slug: amanda-natividad
     name: Amanda Natividad
-    company: "DRAFT (unverified): SparkToro"
-    expertise: "DRAFT (unverified): audience-first marketing, content strategy"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Chief Evangelist at SparkToro; also runs Zero Click Marketing (podcast + consultancy) (per amandanat.com)"
+    expertise: "Audience-first marketing, zero-click content strategy, audience research (per amandanat.com)"
+    linkedin_url: https://www.linkedin.com/in/amandanat
+    website_url: https://amandanat.com/
+    youtube_url: https://www.youtube.com/@amandanat_
+    why_selected: "As Chief Evangelist at SparkToro and host of the Zero Click Marketing podcast, Amanda Natividad practices audience-first content strategy in public — directly relevant to organic B2B content (per amandanat.com)."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/amandanat/
+      - label: Zero Click Marketing (podcast/consultancy)
+        url: https://zeroclickmarketing.co/
 
   - slug: dave-gerhardt
     name: Dave Gerhardt
-    company: "DRAFT (unverified): Exit Five"
-    expertise: "DRAFT (unverified): B2B SaaS marketing, brand, community"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Founder of Exit Five (B2B marketing community); former CMO at Privy, former VP Marketing/Chief Brand Officer at Drift (per davegerhardt.com)"
+    expertise: "B2B SaaS marketing, founder-led brand building, community; author of 'Founder Brand' (per davegerhardt.com)"
+    linkedin_url: https://www.linkedin.com/in/davegerhardt/
+    website_url: https://davegerhardt.com/
+    youtube_url: https://www.youtube.com/@heydavegerhardt
+    why_selected: "Dave Gerhardt built Exit Five into a leading B2B marketing community largely through his own organic LinkedIn presence, after using the same playbook to grow brand awareness at Drift and Privy (per davegerhardt.com)."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/davegerhardt/
+      - label: Exit Five (company site)
+        url: https://www.exitfive.com/
 
   - slug: chris-walker
     name: Chris Walker
-    company: "DRAFT (unverified): formerly Refine Labs; founder of a newer venture — TITLE/COMPANY MAY HAVE CHANGED, needs confirmation"
-    expertise: "DRAFT (unverified): B2B demand generation, go-to-market strategy"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "TODO — confirmed he founded Refine Labs (2019) but is NO LONGER involved in its day-to-day operations; Refine Labs is now independently owned and led by CEO Megan Bowen. His current company/title is not stated on refinelabs.com/chris-walker and needs a separate source to confirm."
+    expertise: "B2B demand generation and go-to-market strategy; founded Refine Labs around challenging traditional lead-based demand gen (per refinelabs.com/chris-walker)"
+    linkedin_url: "https://www.linkedin.com/in/chriswalker171/?skipRedirect=true"
+    website_url: https://www.refinelabs.com/chris-walker
+    youtube_url: https://www.youtube.com/refinelabs
+    why_selected: "Chris Walker built a large, outspoken organic LinkedIn following around a specific, widely-cited B2B demand-generation philosophy (per refinelabs.com/chris-walker)."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/chriswalker171/
+    notes: "NOTE: the YouTube URL provided (youtube.com/refinelabs) is Refine Labs' company channel, not confirmed to be Chris Walker's personal channel — worth double-checking given he's confirmed no longer active day-to-day at Refine Labs."
 
   - slug: ross-simmonds
     name: Ross Simmonds
-    company: "DRAFT (unverified): Foundation Marketing"
-    expertise: "DRAFT (unverified): content distribution, content repurposing"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Founder of Foundation Marketing (foundationinc.co); also runs Distribution.ai (per rosssimmonds.com)"
+    expertise: "Content marketing, SEO, and content distribution for SaaS/B2B brands (per rosssimmonds.com)"
+    linkedin_url: https://www.linkedin.com/in/rosssimmonds/
+    website_url: https://rosssimmonds.com/
+    youtube_url: https://www.youtube.com/@RossSimmondsTV
+    why_selected: "Ross Simmonds grew Foundation Marketing and a 75,000+ subscriber audience by publicly practicing the content-distribution tactics he teaches, with a client roster including major SaaS brands (per rosssimmonds.com)."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/thecoolestcool/
 
   - slug: gaetano-dinardi
     name: Gaetano DiNardi
-    company: "TODO — uncertain of current company, needs confirmation"
-    expertise: "DRAFT (unverified): SaaS SEO, demand generation"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Independent growth-marketing advisor to B2B SaaS companies including Kustomer, Gong, Cognism, Workvivo, DataGrail, and Aura; formerly Director of Demand Gen at Nextiva, VP Growth at Aura, VP Marketing at Sales Hacker (per officialgaetano.com/about)"
+    expertise: "B2B SaaS demand generation, SEO, and growth marketing (per officialgaetano.com/about)"
+    linkedin_url: https://www.linkedin.com/in/officialg/
+    website_url: https://officialgaetano.com/
+    youtube_url: https://www.youtube.com/officialgaetano
+    why_selected: "Gaetano DiNardi's organic content is backed by a track record of scaling demand generation at multiple B2B SaaS companies (Nextiva, Aura, Sales Hacker), giving his advice practical, results-based credibility (per officialgaetano.com/about)."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/official_gaetano
+    notes: "NOTE: the YouTube channel provided (youtube.com/officialgaetano) is primarily a music channel per officialgaetano.com — confirm it actually hosts his marketing content before pulling a transcript from it, or ask for a different marketing-specific video URL."
 
   - slug: devin-reed
     name: Devin Reed
-    company: "DRAFT (unverified): The Reeder / Stacked Marketer-adjacent — needs confirmation"
-    expertise: "DRAFT (unverified): B2B content strategy, sales enablement storytelling"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Founder of The Reeder, a content-strategy consultancy for B2B tech; previously built the '95-5 Content System' at Gong (per thereeder.co)"
+    expertise: "B2B content strategy and executive LinkedIn growth — the 95-5 Content System (per thereeder.co)"
+    linkedin_url: https://www.linkedin.com/in/devinreed/
+    website_url: https://www.thereeder.co/
+    youtube_url: https://www.youtube.com/@TheReederCo
+    why_selected: "Devin Reed built the 95-5 Content System at Gong — credited with helping drive its growth from $20M to $200M ARR — and now runs an Executive LinkedIn Accelerator, making him a direct practitioner of B2B LinkedIn strategy (per thereeder.co)."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/devinreeed/
 
   - slug: katelyn-bourgoin
     name: Katelyn Bourgoin
-    company: "DRAFT (unverified): Customer Camp"
-    expertise: "DRAFT (unverified): customer research, buyer psychology"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Why We Buy (rebranded from Customer Camp) — buyer-psychology newsletter and messaging products (per learnwhywebuy.com)"
+    expertise: "Buyer psychology, customer research, and messaging/copywriting (per learnwhywebuy.com)"
+    linkedin_url: https://www.linkedin.com/in/katebour/
+    website_url: https://learnwhywebuy.com/
+    youtube_url: "TODO — not provided; no YouTube channel was given for Katelyn Bourgoin. learnwhywebuy.com links to a Spotify podcast instead (see other_links below)."
+    why_selected: "Katelyn Bourgoin built a 63,000+ subscriber newsletter teaching buyer psychology and messaging, and is publicly cited by other experts in this repository — Justin Welsh and Amanda Natividad both appear as testimonials on learnwhywebuy.com — as a trusted voice (per learnwhywebuy.com)."
+    other_links:
+      - label: X
+        url: https://x.com/KateBour
+      - label: "Podcast (found on learnwhywebuy.com, NOT explicitly provided by user — confirm before treating as canonical)"
+        url: https://open.spotify.com/show/376jWKn4cjBvWOUt7ClqHx
 
   - slug: april-dunford
     name: April Dunford
-    company: "DRAFT (unverified): Ambient Strategy"
-    expertise: "DRAFT (unverified): product positioning, messaging"
-    linkedin_url: TODO
-    website_url: TODO
-    youtube_url: TODO
-    why_selected: TODO
+    company: "Independent positioning consultant; author of 'Obviously Awesome' and 'Sales Pitch' (per aprildunford.com)"
+    expertise: "B2B product/company positioning, messaging, and sales pitch design (per aprildunford.com)"
+    linkedin_url: "https://www.linkedin.com/in/aprildunford?originalSubdomain=ca"
+    website_url: https://www.aprildunford.com/
+    youtube_url: https://www.youtube.com/@positioningshow
+    why_selected: "As author of the definitive B2B positioning book 'Obviously Awesome,' April Dunford's own LinkedIn content models how clear positioning produces clear, high-performing organic posts (per aprildunford.com)."
+    other_links:
+      - label: Instagram
+        url: https://www.instagram.com/aprildunford/
