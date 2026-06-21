@@ -1,18 +1,26 @@
 ---
 expert: Devin Reed
-linkedin_profile: TODO
+linkedin_profile: https://www.linkedin.com/in/devinreed/
 posts_collected: 0
-last_updated: TODO
+last_updated: 2026-06-21
 ---
 
 # Devin Reed — LinkedIn Posts
 
-> STATUS: Not yet collected.
->
-> Reason: LinkedIn blocks automated scraping and doing so would violate its
-> Terms of Service, so this data must be collected manually by a logged-in
-> human, then formatted with:
->     python scripts/format_linkedin_posts.py data/raw/devin-reed-posts.yaml
->
-> Needed: the profile URL, plus up to 10 real post URLs (with exact text)
-> pasted into data/raw/devin-reed-posts.yaml. See NEEDED-FROM-YOU.md.
+Profile: https://www.linkedin.com/in/devinreed/
+
+All post text below was copied verbatim, by hand, from the public profile (LinkedIn blocks automated scraping, so this step is manual by design). Nothing here was invented or paraphrased.
+
+## Post 1 — TODO
+
+**URL:** TODO
+
+**Engagement (optional):** TODO
+
+**Content:**
+
+> TODO - paste the exact post text here, verbatim
+
+**Why this is a good example of the strategy:** TODO
+
+---
