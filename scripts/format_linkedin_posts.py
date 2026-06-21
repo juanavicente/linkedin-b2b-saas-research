@@ -41,12 +41,15 @@ def main():
     name = data["name"]
     profile_url = data.get("linkedin_profile", "TODO")
     posts = data.get("posts", []) or []
+    # Don't count placeholder/template entries (url still "TODO") as real
+    # collected posts — only count ones that actually have a real URL.
+    real_posts = [p for p in posts if str(p.get("url", "TODO")).strip().upper() != "TODO"]
 
     lines = [
         "---",
         f"expert: {name}",
         f"linkedin_profile: {profile_url}",
-        f"posts_collected: {len(posts)}",
+        f"posts_collected: {len(real_posts)}",
         f"last_updated: {date.today().isoformat()}",
         "---",
         "",
