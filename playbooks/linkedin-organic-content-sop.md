@@ -776,6 +776,174 @@ When this loop is executed consistently, LinkedIn stops being a random publishin
 
 ---
 
+## 7. Design Decisions and Trade-offs
+
+One of the biggest lessons from this research is that **every content strategy is a set of trade-offs**. The experts I studied have achieved strong results, but they optimize for different goals: reach, authority, pipeline, community, or brand recognition.
+
+Instead of pretending that one universal formula exists, I documented the major design decisions behind this playbook and the alternatives that were considered.
+
+---
+
+### 7.1 Decision 1 — Four Posts per Week Instead of Daily Posting
+
+#### Problem
+
+How frequently should an early-stage B2B SaaS company publish on LinkedIn?
+
+#### Alternatives considered
+
+| Option                      | Advantages                                            | Risks                                           |
+| --------------------------- | ----------------------------------------------------- | ----------------------------------------------- |
+| **Daily posting**           | More surface area for reach; stronger habit formation | Quality declines; operationally expensive       |
+| **Three high-effort posts** | Higher polish; easier review process                  | Lower learning velocity; fewer audience signals |
+| **Five short posts**        | Faster production; easier experimentation             | Can become repetitive and shallow               |
+
+#### Decision
+
+**Chosen option:** **Four posts per week**.
+
+#### Why
+
+This cadence creates a balance between **consistency and insight quality**. It also aligns with the quality-first reasoning influenced by **Katelyn Bourgoin’s buyer-insight approach** and avoids the sustainability risks associated with daily publishing (`research/linkedin-posts/katelyn-bourgoin.md`).
+
+#### Trade-off accepted
+
+The system sacrifices some potential algorithmic exposure in exchange for **higher average post quality and better long-term sustainability**.
+
+---
+
+### 7.2 Decision 2 — Founder-Led Distribution Instead of Company-Page-First Distribution
+
+#### Problem
+
+Should the primary publishing channel be the **founder’s personal profile** or the **company LinkedIn page**?
+
+#### Alternatives considered
+
+| Option                 | Advantages                                  | Risks                                        |
+| ---------------------- | ------------------------------------------- | -------------------------------------------- |
+| **Company-page-first** | Stronger brand ownership; easier governance | Lower organic reach; weaker human connection |
+| **Founder-only**       | Higher engagement; stronger trust signals   | Creates dependence on a single individual    |
+| **Hybrid model**       | Combines reach and brand continuity         | Requires more coordination                   |
+
+#### Decision
+
+**Chosen option:** **Hybrid model with founder-led distribution**.
+
+#### Why
+
+Research from **Dave Gerhardt** and **Devin Reed** consistently shows that personal profiles generate significantly more meaningful engagement than company pages, especially for early-stage B2B SaaS brands (`research/linkedin-posts/dave-gerhardt.md`; `research/linkedin-posts/devin-reed.md`).
+
+The founder becomes the **primary attention gateway**, while the company page acts as a **credibility and continuity layer**.
+
+#### Trade-off accepted
+
+This approach increases the importance of the founder’s availability and communication discipline. If the founder stops participating, the distribution engine becomes less effective.
+
+---
+
+### 7.3 Decision 3 — Text-First by Default Instead of Carousel-First by Default
+
+#### Problem
+
+Should the default content format be **text posts** or **visual carousels**?
+
+#### Alternatives considered
+
+| Option             | Advantages                                    | Risks                                        |
+| ------------------ | --------------------------------------------- | -------------------------------------------- |
+| **Carousel-first** | Higher dwell time; strong save/share behavior | Requires design resources; slower production |
+| **Text-first**     | Fast iteration; lower production cost         | Less visually differentiated                 |
+| **Mixed 50/50**    | Format flexibility                            | Harder to standardize operationally          |
+
+#### Decision
+
+**Chosen option:** **Text-first by default, visuals when they improve comprehension**.
+
+#### Why
+
+This decision was influenced by **Amanda Natividad’s zero-click philosophy** and the operational reality of small SaaS teams (`research/linkedin-posts/amanda-natividad.md`). The goal is to ensure that valuable ideas can be published **without requiring a designer for every post**.
+
+#### Trade-off accepted
+
+The content may appear less visually polished than creator-led carousel-heavy feeds, but it becomes **faster to produce, easier to test, and more scalable for a small team**.
+
+---
+
+### 7.4 Decision 4 — Distribution-First Validation Before SEO Expansion
+
+#### Problem
+
+Should the company invest first in **SEO content production** or in **social distribution and audience feedback loops**?
+
+#### Alternatives considered
+
+| Option                  | Advantages                                            | Risks                                                      |
+| ----------------------- | ----------------------------------------------------- | ---------------------------------------------------------- |
+| **SEO-first**           | Long-term compounding traffic                         | Slow feedback cycle; difficult to validate messaging early |
+| **Distribution-first**  | Rapid audience feedback; easier positioning iteration | Less durable traffic accumulation                          |
+| **Parallel investment** | Diversified acquisition                               | Too resource-intensive for most early-stage teams          |
+
+#### Decision
+
+**Chosen option:** **Distribution-first for the first 6–12 months**.
+
+#### Why
+
+**Ross Simmonds** argues that distribution is often the bottleneck, not creation (`research/linkedin-posts/ross-simmonds.md`). For an early-stage SaaS company, immediate conversations and positioning feedback are usually more valuable than long-term search traffic that may take months to materialize.
+
+#### Trade-off accepted
+
+The strategy delays some long-term SEO compounding in exchange for **faster learning and clearer market positioning during the critical early growth stage**.
+
+---
+
+### 7.5 Decision 5 — Conversation Metrics Instead of Impression Metrics as the Primary KPI
+
+#### Problem
+
+What should be considered the primary indicator of success?
+
+#### Alternatives considered
+
+| KPI                      | Advantages                                | Risks                                 |
+| ------------------------ | ----------------------------------------- | ------------------------------------- |
+| **Impressions**          | Easy to measure; shows distribution reach | Encourages vanity-metric optimization |
+| **Follower growth**      | Demonstrates audience expansion           | Can grow without business relevance   |
+| **Conversation quality** | Closely connected to trust and pipeline   | Harder to quantify consistently       |
+
+#### Decision
+
+**Chosen option:** **Meaningful conversations as the primary KPI**.
+
+#### Why
+
+This decision is consistent with the relationship-oriented approaches observed in **Dave Gerhardt** and **Devin Reed**, where comments, replies, and direct messages are treated as indicators of genuine audience connection rather than as secondary engagement signals (`research/linkedin-posts/dave-gerhardt.md`; `research/linkedin-posts/devin-reed.md`).
+
+#### Trade-off accepted
+
+The system becomes **less impressive in vanity-metric screenshots** but more aligned with the actual business objective of generating trust, relationships, and qualified opportunities.
+
+---
+
+### The Meta-Decision Behind the Playbook
+
+Looking across all five decisions, a clear pattern emerges:
+
+* **Sustainability over intensity**
+* **Clarity over production complexity**
+* **Human trust over algorithm optimization**
+* **Learning speed over theoretical reach**
+* **Conversations over vanity metrics**
+
+That pattern is intentional.
+
+This playbook is not designed for a venture-backed SaaS company with a dedicated content team, video editor, designer, and marketing operations manager. It is designed for the much more common situation: **a small team trying to build authority and pipeline while simultaneously building the product itself**.
+
+The most important design decision, therefore, is not any individual tactic. It is the decision to build a system that **a real team can continue executing consistently after the initial excitement disappears**.
+
+---
+
 ## 8. Where experts disagree
 
 One of the most valuable parts of this research was identifying that strong B2B SaaS creators do **not** always agree with each other. Instead of copying every recommendation, I compared the different approaches and selected the one that I believe is more sustainable for an early-stage SaaS company.
