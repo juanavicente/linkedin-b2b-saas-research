@@ -93,13 +93,16 @@ The objective is not to maximize impressions. The objective is to create a conte
 If those three outcomes are achieved consistently, follower growth becomes a consequence of audience trust rather than the primary goal.
 
 That is the problem this playbook attempts to solve: **how a resource-constrained B2B SaaS team can build a memorable, trustworthy, and conversation-generating LinkedIn presence without relying on paid amplification or algorithmic shortcuts**.
-## 2. Where experts disagree
+
+---
+
+## 8. Where experts disagree
 
 One of the most valuable parts of this research was identifying that strong B2B SaaS creators do **not** always agree with each other. Instead of copying every recommendation, I compared the different approaches and selected the one that I believe is more sustainable for an early-stage SaaS company.
 
 ---
 
-### 2.1 Text-first posts vs visual-first content
+### 8.1 Text-first posts vs visual-first content
 
 #### Author A — Justin Welsh
 
@@ -129,7 +132,102 @@ For a B2B SaaS company with limited resources, strong ideas are usually a better
 
 ---
 
-### 2.2 Founder-led personal brand vs company-led educational content
+## 2. Design Principles
+
+Before defining workflows, post formats, or publishing schedules, I need to establish **the principles that guide every decision in this playbook**. During the research process, I noticed that the strongest creators were not simply following tactics; they were operating from a small set of consistent beliefs about how people consume information, build trust, and make decisions online.
+
+These principles work as the **UX foundation of the entire system**. If a future tactic conflicts with one of them, the principle should win.
+
+---
+
+### 2.1 Audience-first over algorithm-first
+
+The easiest trap on LinkedIn is to optimize for what the platform might reward instead of what the audience actually needs. Amanda Natividad repeatedly emphasizes creating **zero-click value**, where the reader receives a useful idea immediately rather than being pushed toward a link (`research/linkedin-posts/amanda-natividad.md`).
+
+This principle changes the design of every post:
+
+* the main insight must appear early,
+* the reader should not need additional context to understand the value,
+* and the post should feel useful even if it is the only piece of content the person ever sees from the company.
+
+A useful mental model is this:
+
+> **Write as if the reader will never click, never follow, and never see another post from you again.**
+
+If the content is still valuable under those conditions, it is probably valuable enough to earn trust.
+
+---
+
+### 2.2 Clarity over cleverness
+
+April Dunford’s positioning work reinforced an uncomfortable truth: **confused audiences do not become customers** (`research/linkedin-posts/april-dunford.md`). A post that sounds intelligent but forces the reader to decode what is being said creates friction instead of authority.
+
+For that reason, this playbook prioritizes:
+
+* concrete language over jargon,
+* specific examples over abstract claims,
+* and short, direct sentences over overly sophisticated phrasing.
+
+This does not mean writing in a simplistic way. It means respecting the fact that LinkedIn is usually consumed **between interruptions**: meetings, emails, Slack notifications, and phone calls. Clear writing is not a stylistic preference; it is a usability requirement.
+
+---
+
+### 2.3 Consistency over intensity
+
+Justin Welsh provides strong evidence that long-term consistency compounds audience growth (`research/linkedin-posts/justin-welsh.md`). However, the important lesson is not “post constantly.” The deeper lesson is that **a sustainable system beats a heroic burst of effort**.
+
+A founder who publishes excellent content for two weeks and disappears for the next six months will struggle to build recognition. A team that can reliably publish thoughtful content every week is much more likely to create a lasting association in the market.
+
+The principle I adopt is:
+
+> **Choose the highest publishing frequency that can be maintained without lowering the quality of insight.**
+
+For most early-stage B2B SaaS companies, that is closer to **3–4 strong posts per week** than to daily publishing.
+
+---
+
+### 2.4 Reusability over one-off content
+
+Ross Simmonds consistently argues that distribution is often more important than creation itself (`research/linkedin-posts/ross-simmonds.md`). I found this particularly persuasive because small SaaS teams rarely suffer from a complete absence of ideas; they suffer from **using each idea only once**.
+
+Every meaningful insight should be treated as a reusable asset that can become:
+
+* a LinkedIn text post,
+* a carousel,
+* a newsletter section,
+* a short video,
+* a webinar talking point,
+* or a sales enablement snippet.
+
+This principle dramatically improves the **return on thinking time**, which is usually the scarcest resource in a young SaaS company.
+
+---
+
+### 2.5 Conversation over broadcasting
+
+One pattern appeared across Dave Gerhardt, Devin Reed, and several of the other experts: the strongest creators behave less like publishers and more like **participants in an ongoing industry conversation** (`research/linkedin-posts/dave-gerhardt.md`; `research/linkedin-posts/devin-reed.md`).
+
+That means comments, replies, and follow-up discussions are not secondary activities; they are part of the product experience of the content itself.
+
+A post that receives 20 thoughtful comments from potential customers is often more valuable than a post that receives 20,000 passive impressions. The objective is not to “broadcast expertise” from a distance, but to create enough relevance that people feel invited to respond.
+
+---
+
+### Why these principles matter
+
+Together, these five principles create a coherent design philosophy:
+
+* **Audience-first** prevents empty engagement chasing.
+* **Clarity-first** reduces cognitive friction.
+* **Consistency-first** protects sustainability.
+* **Reusability-first** improves operational efficiency.
+* **Conversation-first** turns attention into relationships.
+
+Everything that follows in this playbook — personas, content architecture, UI decisions, workflows, and metrics — is built on top of these principles. Without them, the SOP would be a collection of disconnected tactics. With them, it becomes a **designed system rather than a random set of LinkedIn tips**.
+
+---
+
+### 8.2 Founder-led personal brand vs company-led educational content
 
 #### Author A — Dave Gerhardt
 
@@ -159,7 +257,7 @@ In practice, I would use the founder as the **distribution engine** and April Du
 
 ---
 
-### 2.3 Daily posting vs selective high-quality publishing
+### 8.3 Daily posting vs selective high-quality publishing
 
 #### Author A — Chris Walker
 
@@ -189,7 +287,7 @@ My recommended cadence would be **3–4 high-signal posts per week**, supported 
 
 ---
 
-### 2.4 SEO-driven demand capture vs social-driven demand creation
+### 8.4 SEO-driven demand capture vs social-driven demand creation
 
 #### Author A — Gaetano DiNardi
 
