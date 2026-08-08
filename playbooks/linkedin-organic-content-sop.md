@@ -1661,3 +1661,21 @@ If those outcomes are achieved, the company has accomplished something more valu
 
 ---
 
+## References
+
+All strategic recommendations in this playbook are derived from the research collected in this repository, including:
+
+* `research/linkedin-posts/amanda-natividad.md`
+* `research/linkedin-posts/april-dunford.md`
+* `research/linkedin-posts/chris-walker.md`
+* `research/linkedin-posts/dave-gerhardt.md`
+* `research/linkedin-posts/devin-reed.md`
+* `research/linkedin-posts/gaetano-dinardi.md`
+* `research/linkedin-posts/justin-welsh.md`
+* `research/linkedin-posts/katelyn-bourgoin.md`
+* `research/linkedin-posts/lara-acosta.md`
+* `research/linkedin-posts/ross-simmonds.md`
+
+Additional long-form sources and transcripts are available under `research/youtube-transcripts/` and `research/other/`.
+
+The repository is intended as a **research-backed operational reference**, not as a collection of generic LinkedIn growth tips.
