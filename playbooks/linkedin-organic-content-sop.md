@@ -93,3 +93,139 @@ The objective is not to maximize impressions. The objective is to create a conte
 If those three outcomes are achieved consistently, follower growth becomes a consequence of audience trust rather than the primary goal.
 
 That is the problem this playbook attempts to solve: **how a resource-constrained B2B SaaS team can build a memorable, trustworthy, and conversation-generating LinkedIn presence without relying on paid amplification or algorithmic shortcuts**.
+## 2. Where experts disagree
+
+One of the most valuable parts of this research was identifying that strong B2B SaaS creators do **not** always agree with each other. Instead of copying every recommendation, I compared the different approaches and selected the one that I believe is more sustainable for an early-stage SaaS company.
+
+---
+
+### 2.1 Text-first posts vs visual-first content
+
+#### Author A — Justin Welsh
+
+Justin Welsh argues that LinkedIn has become increasingly visual and that formats such as carousels, screenshots, and infographics tend to increase dwell time and engagement. He also emphasizes publishing without external links initially and optimizing for mobile consumption.
+
+**Source:** Justin Welsh, *How to Grow on LinkedIn in 2026*
+https://www.justinwelsh.me/article/linkedin-guide-2026
+
+#### Author B — Amanda Natividad
+
+Amanda Natividad promotes **zero-click content**, where the entire insight is delivered directly in the post itself. The goal is not necessarily to maximize clicks, but to maximize understanding, trust, and memorability.
+
+**Source:** Amanda Natividad, *Exploring Zero Click Content*
+https://www.content10x.com/exploring-content-amanda-natividad/
+
+#### My decision
+
+I would prioritize **Amanda Natividad’s zero-click approach**, while still allowing visual assets when they improve comprehension.
+
+**Why I chose this side:**
+
+* It is easier to execute consistently with a small team.
+* It creates immediate value even if the user never leaves LinkedIn.
+* It avoids over-investing in design production before validating the messaging.
+
+For a B2B SaaS company with limited resources, strong ideas are usually a better differentiator than polished graphics.
+
+---
+
+### 2.2 Founder-led personal brand vs company-led educational content
+
+#### Author A — Dave Gerhardt
+
+Dave Gerhardt strongly advocates for **founder-led and personality-driven content**. He argues that people engage more with individuals than with corporate pages, and that trust is built through consistent personal communication.
+
+**Source:** Dave Gerhardt, *LinkedIn Advertising: What’s Working Now in 2026*
+https://www.youtube.com/watch?v=ax9t2n3IyOg
+
+#### Author B — April Dunford
+
+April Dunford focuses much more on **clear positioning, category definition, and educational messaging**. Her content is less personality-centered and more structured around helping buyers understand why a product matters.
+
+**Source:** April Dunford, *How to Position Your B2B SaaS for Explosive Growth*
+https://www.youtube.com/watch?v=AwGLeRJTIrA
+
+#### My decision
+
+I would use a **hybrid model**, but I would lean toward **Dave Gerhardt’s founder-led distribution strategy**.
+
+**Why I chose this side:**
+
+* Early-stage SaaS companies usually do not have strong brand recognition.
+* Personal profiles typically receive significantly more organic reach than company pages.
+* Educational positioning can still be embedded inside founder posts.
+
+In practice, I would use the founder as the **distribution engine** and April Dunford’s positioning principles as the **message architecture**.
+
+---
+
+### 2.3 Daily posting vs selective high-quality publishing
+
+#### Author A — Chris Walker
+
+Chris Walker emphasizes building a continuous demand generation engine and maintaining a high publishing cadence in order to stay present in the market conversation.
+
+**Source:** Chris Walker, *Demand Gen Keynote*
+https://www.youtube.com/watch?v=L2baqhX1sMg
+
+#### Author B — Katelyn Bourgoin
+
+Katelyn Bourgoin places much greater emphasis on **buyer psychology and insight quality**. Her approach suggests that a single post based on a strong customer insight can be more valuable than several generic posts.
+
+**Source:** Katelyn Bourgoin, *Buyer Psychology: Be Buyable, Not Forgettable*
+https://www.youtube.com/watch?v=q1FD9zUeqTQ
+
+#### My decision
+
+I would choose **Katelyn Bourgoin’s quality-first approach**.
+
+**Why I chose this side:**
+
+* Many B2B SaaS teams cannot realistically produce high-quality daily content.
+* Publishing weak content just to maintain frequency can damage perceived expertise.
+* Buyer-specific insights have a longer shelf life and are easier to repurpose into newsletters, webinars, and sales enablement assets.
+
+My recommended cadence would be **3–4 high-signal posts per week**, supported by active comment engagement, rather than 7 lower-quality posts.
+
+---
+
+### 2.4 SEO-driven demand capture vs social-driven demand creation
+
+#### Author A — Gaetano DiNardi
+
+Gaetano DiNardi combines **SEO, inbound content, and demand generation**, with a strong focus on capturing existing search intent and building evergreen acquisition assets.
+
+**Source:** Gaetano DiNardi, *How to Harness the Power of Demand Generation Marketing for Your Business*
+https://www.youtube.com/watch?v=cVcBqbkTjEg
+
+#### Author B — Ross Simmonds
+
+Ross Simmonds argues that **distribution is often more important than creation**. He focuses on turning one strong asset into many distributed touchpoints across LinkedIn, podcasts, newsletters, and communities.
+
+**Source:** Ross Simmonds, *B2B Content Marketing & Distribution*
+https://www.youtube.com/watch?v=7_bFP2iVVN0
+
+#### My decision
+
+I would prioritize **Ross Simmonds’ distribution-first mindset** for the first 6–12 months.
+
+**Why I chose this side:**
+
+* Distribution produces feedback faster than SEO.
+* LinkedIn allows immediate testing of messaging and positioning.
+* Early-stage SaaS companies usually need conversations and pipeline signals before they need a large organic search footprint.
+
+SEO should still exist, but I would treat it as a **secondary compounding channel**, not the primary growth lever during the initial phase.
+
+---
+
+### Conclusion of this section
+
+These disagreements show that there is **no single “correct” LinkedIn strategy** for B2B SaaS. The final playbook intentionally combines:
+
+* **Zero-click value delivery** (Amanda Natividad),
+* **Founder-led distribution** (Dave Gerhardt),
+* **Insight-first publishing** (Katelyn Bourgoin),
+* **Distribution-focused amplification** (Ross Simmonds).
+
+This combination is the one that I believe offers the best balance between **execution cost, scalability, audience trust, and long-term pipeline impact** for a growing B2B SaaS company.
