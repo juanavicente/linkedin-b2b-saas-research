@@ -597,6 +597,185 @@ That standard keeps the content system aligned with the realities of how B2B Saa
 
 ---
 
+## 6. The Weekly Operating Flow
+
+A content strategy fails when it depends on **motivation** instead of **workflow**. During the research process, I noticed that the strongest creators — despite having very different styles — all operate with some form of **repeatable production rhythm**.
+
+The purpose of this section is to transform the previous design decisions into a **weekly operating system that a small B2B SaaS team can realistically maintain alongside product, sales, customer support, and hiring responsibilities**.
+
+The workflow is intentionally designed around **four publishing days per week**. This cadence reflects the quality-first decision established earlier in the playbook and avoids the unsustainable pressure of daily posting.
+
+---
+
+### 6.1 Monday — Research and Signal Collection
+
+**Goal:** Identify real audience problems before writing any content.
+
+This is the most important day of the system because it determines whether the week’s posts will be based on **customer reality** or on internal assumptions.
+
+#### Inputs to collect
+
+* Sales call notes
+* Customer support conversations
+* Product feedback threads
+* LinkedIn comments from the previous week
+* Competitor messaging changes
+* Industry discussions and podcasts
+
+This approach is strongly influenced by **Katelyn Bourgoin’s buyer-research mindset**, which emphasizes observing the language customers naturally use when describing their frustrations (`research/linkedin-posts/katelyn-bourgoin.md`).
+
+#### Recommended output
+
+Create a simple **“signal backlog”** with three columns:
+
+| Observation                                            | Why it matters          | Possible pillar            |
+| ------------------------------------------------------ | ----------------------- | -------------------------- |
+| “Prospects keep asking what makes us different from X” | Positioning confusion   | Positioning                |
+| “Founders say they get impressions but no replies”     | Engagement problem      | Customer Pain Points       |
+| “Customers misunderstood our pricing model”            | Messaging clarity issue | Founder / Operator Lessons |
+
+The objective is to finish Monday with **5–10 validated content signals**, not with finished posts.
+
+---
+
+### 6.2 Tuesday — Drafting and Structuring
+
+**Goal:** Convert the strongest signals into publishable drafts.
+
+I recommend selecting **four ideas** that map to different content pillars to maintain cognitive variety throughout the week.
+
+#### Drafting sequence
+
+1. Write the **recognition hook** first.
+2. Expand the **problem framing**.
+3. Add the **core insight or framework**.
+4. Include **evidence, an example, or an observation**.
+5. End with a **conversation-oriented CTA**.
+
+This sequencing reflects the readability principles discussed in the UI section and is consistent with **Amanda Natividad’s zero-click value approach** (`research/linkedin-posts/amanda-natividad.md`).
+
+#### Time-box recommendation
+
+* **30 minutes per draft maximum** for the first version.
+* Avoid polishing during ideation.
+* Focus on **clarity of thought before elegance of wording**.
+
+By the end of Tuesday, the team should have **four complete first drafts** ready for review.
+
+---
+
+### 6.3 Wednesday — Publishing and Active Engagement
+
+**Goal:** Turn published content into conversation.
+
+Publishing is only half of the workflow. Several experts in the research — particularly **Dave Gerhardt** and **Devin Reed** — consistently treat engagement as a core part of content distribution rather than an optional follow-up activity (`research/linkedin-posts/dave-gerhardt.md`; `research/linkedin-posts/devin-reed.md`).
+
+#### Publishing checklist
+
+* Verify the first two lines work on mobile.
+* Remove unnecessary jargon.
+* Ensure the main insight appears before the fold when possible.
+* Confirm the CTA invites discussion rather than pushing a sale.
+
+#### Engagement rule
+
+For the first **60–90 minutes after publishing**:
+
+* reply to every thoughtful comment,
+* ask follow-up questions,
+* clarify misunderstandings,
+* and avoid one-word responses such as “Thanks!” or “Great point.”
+
+The purpose is to create the feeling that **a real conversation is happening**, not that the post was scheduled and abandoned.
+
+---
+
+### 6.4 Thursday — Repurposing and Distribution
+
+**Goal:** Extend the life of the week’s strongest insight.
+
+This stage is heavily influenced by **Ross Simmonds’ distribution-first philosophy** (`research/linkedin-posts/ross-simmonds.md`). The key question is not “What else should we create?” but **“How many useful assets can we extract from what already performed well?”**
+
+#### Repurposing options
+
+| Original asset       | Repurposed asset             |
+| -------------------- | ---------------------------- |
+| LinkedIn post        | Newsletter section           |
+| LinkedIn post        | 5-slide carousel             |
+| Comment discussion   | FAQ content                  |
+| Founder lesson       | Short native video           |
+| Industry observation | Internal sales talking point |
+
+A useful rule is:
+
+> **If a post generated meaningful comments, it deserves at least one additional format.**
+
+This dramatically improves the return on research and writing time.
+
+---
+
+### 6.5 Friday — Analytics and Learning Review
+
+**Goal:** Learn from audience behavior without becoming obsessed with vanity metrics.
+
+I recommend reviewing **signal quality before reach metrics**.
+
+#### Primary metrics
+
+* Number of meaningful comments
+* Number of qualified direct messages
+* Saves from relevant industry peers
+* Shares accompanied by commentary
+* Repeat engagement from the same audience segment
+
+#### Secondary metrics
+
+* Impressions
+* Follower growth
+* Reactions (likes, celebrates, etc.)
+
+This hierarchy is intentional. A post with **8 qualified founder comments** is often more valuable than a post with **20,000 impressions and no follow-up conversations**.
+
+#### Weekly reflection questions
+
+* Which hook produced the fastest recognition?
+* Which topic generated the most detailed replies?
+* Which post attracted the wrong audience?
+* What language did prospects use repeatedly in comments or DMs?
+* What should be turned into a deeper asset next week?
+
+Documenting these answers creates a **compounding insight database**, which becomes increasingly valuable over time.
+
+---
+
+### 6.6 The 5-Hour Weekly Model
+
+To keep the SOP realistic, I estimate the entire workflow at approximately **five focused hours per week**:
+
+| Activity                | Approx. time |
+| ----------------------- | ------------ |
+| Research                | 60 min       |
+| Drafting                | 120 min      |
+| Publishing + engagement | 90 min       |
+| Repurposing             | 30 min       |
+| Analytics review        | 30 min       |
+
+This is important because many LinkedIn playbooks implicitly assume a **full-time content team**, which is unrealistic for most early-stage SaaS companies. The constraint forces prioritization and keeps the system operationally sustainable.
+
+---
+
+### 6.7 The Operating Principle Behind the Workflow
+
+The most important insight from this section is that **content creation is not a single task**. It is a loop:
+
+> **Research → Structure → Publish → Engage → Repurpose → Learn → Research again**
+
+Each stage improves the next one. Customer conversations improve future research; analytics improve future hooks; repurposing reveals which ideas deserve deeper exploration.
+
+When this loop is executed consistently, LinkedIn stops being a random publishing activity and becomes a **continuous audience-learning system for B2B SaaS growth**.
+
+---
+
 ## 8. Where experts disagree
 
 One of the most valuable parts of this research was identifying that strong B2B SaaS creators do **not** always agree with each other. Instead of copying every recommendation, I compared the different approaches and selected the one that I believe is more sustainable for an early-stage SaaS company.
