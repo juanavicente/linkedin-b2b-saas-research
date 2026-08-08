@@ -1375,3 +1375,93 @@ That assumption may be true today, but platform incentives can change. Algorithm
 For that reason, I would treat this playbook not as a permanent truth, but as a **living operating system that should be reviewed and adjusted every 90 days based on real audience and business outcomes**.
 
 ---
+
+## 12. Who I Would Not Recommend Following Blindly
+
+This section is intentionally difficult to write because all ten experts included in the research have produced valuable insights and have achieved meaningful professional results. The question is **not** whether they are credible practitioners. The question is whether I would recommend another early-stage B2B SaaS team to **follow their approach without significant adaptation**.
+
+My answer is **no** for two of the experts, primarily because of **context mismatch**, not because of a lack of expertise.
+
+---
+
+### 12.1 Chris Walker — Excellent Strategist, High Risk of Misapplication
+
+Chris Walker’s work on demand generation has been highly influential, particularly his critique of traditional lead-based marketing and his emphasis on creating demand before capturing it (`research/linkedin-posts/chris-walker.md`). His keynote and broader content ecosystem demonstrate a sophisticated understanding of B2B go-to-market dynamics.
+
+#### Why I would not recommend following him blindly
+
+The challenge is that many of his recommendations assume a level of organizational maturity that **does not exist in most early-stage SaaS companies**. His content often presupposes:
+
+* a dedicated demand-generation function,
+* established sales processes,
+* sufficient content production capacity,
+* and enough market presence to sustain continuous high-volume publishing and audience education.
+
+For a founder or first marketing hire, attempting to copy that operating model too early could create several problems:
+
+* spreading limited resources across too many channels,
+* prioritizing demand-generation theory over customer discovery,
+* and increasing operational complexity before product-market fit is sufficiently validated.
+
+#### What I would still take from him
+
+I would absolutely keep his core insight that **marketing should create demand, not merely collect existing intent**. I would simply apply that principle through a **lighter-weight founder-led content system** rather than through a full-scale demand-generation machine.
+
+---
+
+### 12.2 Justin Welsh — Valuable Tactics, Different Business Model
+
+Justin Welsh is one of the strongest examples of **consistent LinkedIn execution** in the entire research set. His systems for writing, audience building, and content repurposing are exceptionally well documented (`research/linkedin-posts/justin-welsh.md`).
+
+#### Why I would not recommend following him blindly
+
+The important distinction is that Justin Welsh is optimizing for a **solopreneur / creator business model**, not for a typical venture-backed or product-led B2B SaaS company. His incentives are different:
+
+* personal audience growth is a primary asset,
+* educational products and newsletters are central revenue drivers,
+* and his brand is intentionally inseparable from the business itself.
+
+A SaaS founder who copies his style too literally may accidentally create **a strong personal brand that is only loosely connected to the company’s product positioning**. The audience might follow the founder for productivity, career, or entrepreneurship content while remaining unclear about what the SaaS product actually does.
+
+#### What I would still take from him
+
+I would retain his strengths in:
+
+* mobile-first formatting,
+* concise hooks,
+* systematic repurposing,
+* and long-term consistency.
+
+I would not adopt the broader **“creator-first” orientation** as the default model for an early-stage SaaS company whose primary objective is product adoption and revenue growth.
+
+---
+
+### Why I Did Not Include Other Experts Here
+
+I considered adding **Lara Acosta** because her approach is heavily optimized for rapid LinkedIn growth and personal-brand acceleration. However, I ultimately decided **not** to include her in this section because her content remains highly transferable for founders who are specifically trying to build personal visibility on LinkedIn (`research/linkedin-posts/lara-acosta.md`).
+
+Similarly, **Dave Gerhardt** and **Ross Simmonds** operate at a high level of sophistication, but their frameworks are still relatively adaptable to smaller SaaS teams because they focus on **distribution, positioning, and relationship-building principles** rather than on complex organizational infrastructure.
+
+---
+
+### The Principle Behind This Evaluation
+
+The most important conclusion from this section is that **expertise is not automatically transferable**. A strategy can be:
+
+* highly effective for the person using it,
+* internally consistent,
+* and still be the wrong default recommendation for a different company, team size, or stage of growth.
+
+That is why I would frame the evaluation this way:
+
+| Expert                      | Valuable? | Follow blindly?     |
+| --------------------------- | --------- | ------------------- |
+| Chris Walker                | **Yes**   | **No**              |
+| Justin Welsh                | **Yes**   | **No**              |
+| The remaining eight experts | **Yes**   | **With adaptation** |
+
+This distinction reflects the central philosophy of the entire playbook:
+
+> **Strong operators learn from experts, but they design systems for their own constraints rather than copying someone else’s operating environment unchanged.**
+
+---
