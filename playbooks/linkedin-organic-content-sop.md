@@ -96,42 +96,6 @@ That is the problem this playbook attempts to solve: **how a resource-constraine
 
 ---
 
-## 8. Where experts disagree
-
-One of the most valuable parts of this research was identifying that strong B2B SaaS creators do **not** always agree with each other. Instead of copying every recommendation, I compared the different approaches and selected the one that I believe is more sustainable for an early-stage SaaS company.
-
----
-
-### 8.1 Text-first posts vs visual-first content
-
-#### Author A — Justin Welsh
-
-Justin Welsh argues that LinkedIn has become increasingly visual and that formats such as carousels, screenshots, and infographics tend to increase dwell time and engagement. He also emphasizes publishing without external links initially and optimizing for mobile consumption.
-
-**Source:** Justin Welsh, *How to Grow on LinkedIn in 2026*
-https://www.justinwelsh.me/article/linkedin-guide-2026
-
-#### Author B — Amanda Natividad
-
-Amanda Natividad promotes **zero-click content**, where the entire insight is delivered directly in the post itself. The goal is not necessarily to maximize clicks, but to maximize understanding, trust, and memorability.
-
-**Source:** Amanda Natividad, *Exploring Zero Click Content*
-https://www.content10x.com/exploring-content-amanda-natividad/
-
-#### My decision
-
-I would prioritize **Amanda Natividad’s zero-click approach**, while still allowing visual assets when they improve comprehension.
-
-**Why I chose this side:**
-
-* It is easier to execute consistently with a small team.
-* It creates immediate value even if the user never leaves LinkedIn.
-* It avoids over-investing in design production before validating the messaging.
-
-For a B2B SaaS company with limited resources, strong ideas are usually a better differentiator than polished graphics.
-
----
-
 ## 2. Design Principles
 
 Before defining workflows, post formats, or publishing schedules, I need to establish **the principles that guide every decision in this playbook**. During the research process, I noticed that the strongest creators were not simply following tactics; they were operating from a small set of consistent beliefs about how people consume information, build trust, and make decisions online.
@@ -317,36 +281,6 @@ That perspective will shape the next sections on information architecture, post 
 
 ---
 
-### 8.2 Founder-led personal brand vs company-led educational content
-
-#### Author A — Dave Gerhardt
-
-Dave Gerhardt strongly advocates for **founder-led and personality-driven content**. He argues that people engage more with individuals than with corporate pages, and that trust is built through consistent personal communication.
-
-**Source:** Dave Gerhardt, *LinkedIn Advertising: What’s Working Now in 2026*
-https://www.youtube.com/watch?v=ax9t2n3IyOg
-
-#### Author B — April Dunford
-
-April Dunford focuses much more on **clear positioning, category definition, and educational messaging**. Her content is less personality-centered and more structured around helping buyers understand why a product matters.
-
-**Source:** April Dunford, *How to Position Your B2B SaaS for Explosive Growth*
-https://www.youtube.com/watch?v=AwGLeRJTIrA
-
-#### My decision
-
-I would use a **hybrid model**, but I would lean toward **Dave Gerhardt’s founder-led distribution strategy**.
-
-**Why I chose this side:**
-
-* Early-stage SaaS companies usually do not have strong brand recognition.
-* Personal profiles typically receive significantly more organic reach than company pages.
-* Educational positioning can still be embedded inside founder posts.
-
-In practice, I would use the founder as the **distribution engine** and April Dunford’s positioning principles as the **message architecture**.
-
----
-
 ## 4. Information Architecture of the Content System
 
 After defining **who the content is designed for**, the next question is **how the information should be organized**. This is not only a marketing decision; it is an **information architecture problem**.
@@ -500,6 +434,72 @@ A reader who encounters multiple posts over several weeks should gradually learn
 * and whether its ideas are supported by evidence.
 
 That cumulative learning effect is what transforms LinkedIn from a simple publishing channel into a **long-term trust-building interface for B2B SaaS growth**.
+
+---
+
+## 8. Where experts disagree
+
+One of the most valuable parts of this research was identifying that strong B2B SaaS creators do **not** always agree with each other. Instead of copying every recommendation, I compared the different approaches and selected the one that I believe is more sustainable for an early-stage SaaS company.
+
+---
+
+### 8.1 Text-first posts vs visual-first content
+
+#### Author A — Justin Welsh
+
+Justin Welsh argues that LinkedIn has become increasingly visual and that formats such as carousels, screenshots, and infographics tend to increase dwell time and engagement. He also emphasizes publishing without external links initially and optimizing for mobile consumption.
+
+**Source:** Justin Welsh, *How to Grow on LinkedIn in 2026*
+https://www.justinwelsh.me/article/linkedin-guide-2026
+
+#### Author B — Amanda Natividad
+
+Amanda Natividad promotes **zero-click content**, where the entire insight is delivered directly in the post itself. The goal is not necessarily to maximize clicks, but to maximize understanding, trust, and memorability.
+
+**Source:** Amanda Natividad, *Exploring Zero Click Content*
+https://www.content10x.com/exploring-content-amanda-natividad/
+
+#### My decision
+
+I would prioritize **Amanda Natividad’s zero-click approach**, while still allowing visual assets when they improve comprehension.
+
+**Why I chose this side:**
+
+* It is easier to execute consistently with a small team.
+* It creates immediate value even if the user never leaves LinkedIn.
+* It avoids over-investing in design production before validating the messaging.
+
+For a B2B SaaS company with limited resources, strong ideas are usually a better differentiator than polished graphics.
+
+---
+
+### 8.2 Founder-led personal brand vs company-led educational content
+
+#### Author A — Dave Gerhardt
+
+Dave Gerhardt strongly advocates for **founder-led and personality-driven content**. He argues that people engage more with individuals than with corporate pages, and that trust is built through consistent personal communication.
+
+**Source:** Dave Gerhardt, *LinkedIn Advertising: What’s Working Now in 2026*
+https://www.youtube.com/watch?v=ax9t2n3IyOg
+
+#### Author B — April Dunford
+
+April Dunford focuses much more on **clear positioning, category definition, and educational messaging**. Her content is less personality-centered and more structured around helping buyers understand why a product matters.
+
+**Source:** April Dunford, *How to Position Your B2B SaaS for Explosive Growth*
+https://www.youtube.com/watch?v=AwGLeRJTIrA
+
+#### My decision
+
+I would use a **hybrid model**, but I would lean toward **Dave Gerhardt’s founder-led distribution strategy**.
+
+**Why I chose this side:**
+
+* Early-stage SaaS companies usually do not have strong brand recognition.
+* Personal profiles typically receive significantly more organic reach than company pages.
+* Educational positioning can still be embedded inside founder posts.
+
+In practice, I would use the founder as the **distribution engine** and April Dunford’s positioning principles as the **message architecture**.
 
 ---
 
