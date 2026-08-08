@@ -437,6 +437,166 @@ That cumulative learning effect is what transforms LinkedIn from a simple publis
 
 ---
 
+## 5. UI Decision: How a LinkedIn Post Should Look
+
+When people talk about LinkedIn content, they usually focus on **what to say**. Much less attention is given to **how the information is visually experienced on a mobile screen**, even though the majority of LinkedIn consumption happens in short, interruption-heavy sessions.
+
+From a UI perspective, a LinkedIn post is not just text. It is a **micro-interface** with its own hierarchy, spacing, rhythm, and interaction patterns. Poor formatting increases cognitive effort; good formatting makes the same idea feel easier to understand.
+
+This section defines the visual and structural rules that should be applied consistently across the content system.
+
+---
+
+### 5.1 Hook Design: Optimize for Recognition, Not Curiosity
+
+Many creators rely on curiosity-driven hooks such as:
+
+* “I can’t believe this happened…”
+* “Nobody is talking about this…”
+* “This changed everything for our business…”
+
+After reviewing the research, I believe those hooks are often overused in B2B SaaS because they create **attention without necessarily creating trust**.
+
+A better pattern is **problem recognition**.
+
+#### Weak hook
+
+> “This LinkedIn trick increased our reach by 300%.”
+
+#### Stronger hook
+
+> “Your LinkedIn posts are probably getting impressions but no conversations.”
+
+The second version immediately tells the reader **whether the post is relevant to them**, which aligns with the audience-first principle established earlier.
+
+This recommendation is influenced by **Katelyn Bourgoin’s focus on buyer recognition** and **Amanda Natividad’s emphasis on delivering value immediately** (`research/linkedin-posts/katelyn-bourgoin.md`; `research/linkedin-posts/amanda-natividad.md`).
+
+---
+
+### 5.2 Line Length: Design for Mobile Scanning
+
+Desktop writing habits often produce paragraphs that feel overwhelming on a phone. To reduce visual friction, I recommend:
+
+* **1 sentence per line** whenever possible
+* **2 short lines maximum** before a visual break
+* **3-line paragraphs only for explanatory sections**
+
+#### Example
+
+Instead of:
+
+> “Most SaaS companies struggle with LinkedIn because they publish inconsistently, focus too much on product announcements, and fail to develop a recognizable point of view that audiences can remember over time.”
+
+Use:
+
+> Most SaaS companies don’t fail on LinkedIn because they never publish.
+>
+> They fail because their content sounds exactly like everyone else’s.
+>
+> Product updates.
+> Generic growth advice.
+> No recognizable point of view.
+
+The second version is **easier to scan, easier to pause on, and easier to remember**.
+
+---
+
+### 5.3 White Space Is a Usability Tool
+
+White space is often treated as a stylistic choice, but in a fast-scrolling feed it functions as a **navigation aid**. Strategic spacing helps readers identify:
+
+* the main claim,
+* supporting evidence,
+* transitions,
+* and the final takeaway.
+
+A useful rule is:
+
+> **Every time the idea changes, create visual breathing room.**
+
+This is especially important for longer educational posts, where the risk is not that people disagree with the content, but that they **abandon it before reaching the useful part**.
+
+---
+
+### 5.4 Choosing the Right Format
+
+Different ideas deserve different interfaces. Based on the research, I would use the following decision matrix:
+
+| Format                 | Best for                                                 | Influenced by             |
+| ---------------------- | -------------------------------------------------------- | ------------------------- |
+| **Text-only post**     | Opinions, customer insights, founder lessons             | Amanda Natividad          |
+| **Carousel**           | Frameworks, comparisons, step-by-step processes          | Lara Acosta, Justin Welsh |
+| **Screenshot / image** | Social proof, metrics, workflow examples                 | Justin Welsh              |
+| **Short native video** | Executive visibility, personal authority, demonstrations | Devin Reed                |
+
+The key insight is that **format should follow cognitive complexity**, not personal preference. If an idea can be understood in 20 seconds, forcing it into a 10-slide carousel usually adds friction instead of value.
+
+---
+
+### 5.5 CTA Placement: Keep It Lightweight
+
+One pattern I observed across several experts is that the strongest posts rarely end with aggressive calls to action such as:
+
+* “Book a demo now”
+* “Schedule a call today”
+* “DM me for pricing”
+
+Instead, they tend to use **conversation-oriented CTAs**.
+
+#### Recommended patterns
+
+* “Curious whether other SaaS teams are seeing the same pattern.”
+* “What would you add to this framework?”
+* “Have you tested a different approach?”
+
+This approach is consistent with **Dave Gerhardt’s relationship-driven communication style** and **Devin Reed’s executive engagement strategies** (`research/linkedin-posts/dave-gerhardt.md`; `research/linkedin-posts/devin-reed.md`).
+
+The objective is not to force an immediate conversion. The objective is to **extend the interaction beyond the initial read**.
+
+---
+
+### 5.6 The Recommended Post Template
+
+For most educational B2B SaaS posts, I would standardize the following structure:
+
+#### 1. Recognition Hook (1–2 lines)
+
+> “Your LinkedIn content is probably failing for a reason that has nothing to do with the algorithm.”
+
+#### 2. Problem Framing (2–4 short lines)
+
+Describe the specific situation the reader recognizes.
+
+#### 3. Insight or Framework (3–6 short blocks)
+
+Deliver the actual value immediately, using bullets, numbered steps, or short separated paragraphs.
+
+#### 4. Evidence or Observation (optional)
+
+Include a customer example, metric, experiment, or personal observation that increases credibility.
+
+#### 5. Conversation CTA (1 line)
+
+> “Would you optimize for more reach or more qualified conversations?”
+
+This template keeps the **highest-value information above the “see more” fold whenever possible**, which is critical in a mobile-first environment.
+
+---
+
+### 5.7 The UI Principle Behind the System
+
+The most important conclusion from this section is that **readability is not cosmetic**. It is a conversion variable.
+
+A technically brilliant idea that appears as a dense wall of text will often perform worse than a simpler idea that is structured for rapid comprehension. Good LinkedIn UI design therefore means reducing the distance between **the reader noticing the post** and **the reader understanding the value**.
+
+The principle I will use throughout this SOP is:
+
+> **If a busy founder cannot understand the core idea in less than 10 seconds of scanning, the post is not yet designed well enough.**
+
+That standard keeps the content system aligned with the realities of how B2B SaaS professionals actually consume information on LinkedIn.
+
+---
+
 ## 8. Where experts disagree
 
 One of the most valuable parts of this research was identifying that strong B2B SaaS creators do **not** always agree with each other. Instead of copying every recommendation, I compared the different approaches and selected the one that I believe is more sustainable for an early-stage SaaS company.
