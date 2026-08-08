@@ -1080,3 +1080,84 @@ These disagreements show that there is **no single “correct” LinkedIn strate
 * **Distribution-focused amplification** (Ross Simmonds).
 
 This combination is the one that I believe offers the best balance between **execution cost, scalability, audience trust, and long-term pipeline impact** for a growing B2B SaaS company.
+
+---
+
+## 9. What I Rejected and Why
+
+One of the easiest mistakes when researching successful creators is assuming that **everything they do should become part of the final system**. I deliberately avoided that approach. Some ideas may work for a specific creator, audience, or stage of company growth, but that does not automatically make them good default recommendations for a B2B SaaS playbook.
+
+This section documents the recommendations I chose **not** to include and the reasoning behind those decisions.
+
+---
+
+### 9.1 Rejecting algorithm-timing hacks
+
+A recurring observation in the Justin Welsh research was the practice of **publishing a post without an external link and adding the link later**, after the post had already received initial distribution signals. The tactic was documented in a third-party analysis of his posting behavior.
+
+**Source:** Josh Spector, *How Justin Welsh Actually Uses LinkedIn Right Now*
+https://joshspector.com/justin-welsh-linkedin-system/
+
+#### Why I rejected it
+
+At first glance, the tactic is attractive because it attempts to avoid LinkedIn’s potential preference against outbound links. However, I decided not to include it in the final SOP for three reasons:
+
+* **It is platform-dependent.** If LinkedIn changes its ranking system, the tactic may stop working immediately.
+* **It prioritizes distribution over clarity.** Users who see the original version of the post may not have access to the intended resource.
+* **It is difficult to standardize ethically.** A long-term content system should be based on transparent communication, not on exploiting uncertain algorithm behavior.
+
+For a small SaaS team, I would rather build a system that remains effective even if the platform changes than depend on a workaround that may have a short lifespan.
+
+---
+
+### 9.2 Rejecting “post every day no matter what”
+
+Both Justin Welsh and Chris Walker demonstrate extremely high publishing consistency, and their results suggest that frequent posting can contribute to audience growth and market visibility.
+
+**Sources:**
+
+* Justin Welsh, *Reverse Engineering LinkedIn Success*
+  https://www.justinwelsh.me/newsletter/reverse-engineering-linkedin-success
+* Chris Walker, *Demand Gen Keynote*
+  https://www.youtube.com/watch?v=L2baqhX1sMg
+
+#### Why I rejected it
+
+I do **not** reject consistency itself. I reject the idea that **daily publishing should be treated as a universal requirement**.
+
+For the type of company this playbook targets — a resource-constrained B2B SaaS team — daily posting creates several risks:
+
+* content quality gradually declines,
+* founders begin optimizing for output instead of insight,
+* audience fatigue increases when posts become repetitive,
+* and the operational burden becomes difficult to sustain alongside product, sales, and customer responsibilities.
+
+Katelyn Bourgoin’s buyer-psychology approach influenced this decision because it emphasizes **customer insight quality over publishing volume** (`research/linkedin-posts/katelyn-bourgoin.md`). A single post built around a real customer misunderstanding or buying trigger is often more valuable than several generic productivity or growth posts.
+
+My final recommendation is **3–4 high-signal posts per week**, supported by active engagement in comments and direct conversations.
+
+---
+
+### 9.3 Rejecting “visual-first by default”
+
+Lara Acosta and Justin Welsh both provide strong evidence that carousels and other visual formats can perform well on LinkedIn, particularly for increasing dwell time and encouraging saves (`research/linkedin-posts/lara-acosta.md`; `research/linkedin-posts/justin-welsh.md`).
+
+#### Why I rejected it as a default rule
+
+I intentionally avoided making **visual assets mandatory for every post**.
+
+The reason is not that visuals are ineffective; it is that requiring them changes the entire cost structure of the content system. A founder who needs a designer for every LinkedIn post will publish less frequently, iterate more slowly, and become less responsive to emerging customer conversations.
+
+I would use visuals when they **improve understanding** — for example, explaining a framework, process, or comparison — but I would not require them for opinion pieces, customer observations, or short educational insights.
+
+In other words, I rejected **visual-first as a universal rule** and replaced it with **clarity-first format selection**.
+
+---
+
+### What these rejections reveal
+
+These decisions reveal an important principle behind the entire playbook:
+
+> **The goal is not to imitate the habits of successful creators. The goal is to build a system that an ordinary B2B SaaS team can execute consistently for months without sacrificing clarity, credibility, or sustainability.**
+
+That distinction became one of the most important conclusions of the research process.
