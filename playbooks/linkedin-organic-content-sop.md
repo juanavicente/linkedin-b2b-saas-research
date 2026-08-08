@@ -227,6 +227,96 @@ Everything that follows in this playbook — personas, content architecture, UI 
 
 ---
 
+## 3. UX Decision: Who Is This Content Designed For?
+
+One of the most common weaknesses I found while reviewing B2B SaaS content is that companies try to speak to **everyone who could theoretically buy the product**. The result is content that sounds professional but feels strangely anonymous, because no specific reader can recognize themselves in it.
+
+For that reason, the first UX decision of this playbook is to **design the content for a clearly identifiable person**, not for a broad market category.
+
+---
+
+### 3.1 Primary persona — Early-stage SaaS operator
+
+The content system is optimized for the following reader:
+
+| Attribute         | Description                                                                    |
+| ----------------- | ------------------------------------------------------------------------------ |
+| Role              | Founder, Head of Marketing, Growth Lead, or first marketing hire               |
+| Company stage     | Seed to Series A                                                               |
+| Team size         | 5–50 employees                                                                 |
+| Main pressure     | Generate awareness and pipeline without a large marketing budget               |
+| Daily reality     | Switching constantly between product, customers, sales, hiring, and operations |
+| LinkedIn behavior | Consumes content in short sessions between meetings and notifications          |
+
+This persona is important because it reflects the operational constraints repeatedly discussed by **Dave Gerhardt**, **Devin Reed**, and **Ross Simmonds**: limited time, limited resources, and a strong need for content that produces practical business outcomes (`research/linkedin-posts/dave-gerhardt.md`; `research/linkedin-posts/devin-reed.md`; `research/linkedin-posts/ross-simmonds.md`).
+
+---
+
+### 3.2 Secondary persona — Subject-matter expert who needs visibility
+
+A secondary audience also emerged from the research: the technical or operational expert who understands the product deeply but is **not naturally a content creator**.
+
+Typical examples include:
+
+* product managers,
+* solution engineers,
+* customer success leaders,
+* implementation consultants,
+* and technical founders.
+
+These people often possess the most valuable customer insights, but they struggle to transform those insights into accessible LinkedIn content. The structure of this SOP is intentionally designed to reduce that translation burden through templates, content pillars, and reusable workflows.
+
+---
+
+### 3.3 The LinkedIn user journey
+
+Instead of treating LinkedIn as a publishing platform, I mapped it as a **micro user journey**.
+
+#### Stage 1 — Interruption
+
+The user is scrolling quickly and has not actively chosen to consume content from this company.
+
+**Design implication:** the first two lines must communicate relevance immediately.
+
+#### Stage 2 — Recognition
+
+The user notices a familiar problem: a stalled deal, unclear positioning, low engagement, weak distribution, or difficulty explaining the product.
+
+**Design implication:** posts should begin with recognizable situations rather than abstract industry commentary.
+
+#### Stage 3 — Validation
+
+The reader continues because the post demonstrates an understanding of the problem that feels specific and experience-based. This is where **Katelyn Bourgoin’s buyer-psychology perspective** becomes especially valuable (`research/linkedin-posts/katelyn-bourgoin.md`).
+
+**Design implication:** include concrete observations, customer language, or operational details whenever possible.
+
+#### Stage 4 — Engagement
+
+The user comments, saves the post, shares it internally, or sends a direct message.
+
+**Design implication:** every post should contain an implicit invitation to respond — a question, a trade-off, or an experience that encourages discussion rather than passive agreement.
+
+---
+
+### 3.4 Why this is a UX decision, not just a marketing decision
+
+Traditional marketing documents often define an audience only in terms of **industry, company size, and job title**. A UX approach goes further and asks:
+
+* **What is this person trying to accomplish right now?**
+* **What frustration are they experiencing when they open LinkedIn?**
+* **How much cognitive effort are they willing to spend on a post?**
+* **What action would make the interaction feel successful for them?**
+
+Answering those questions changes the entire content system. It leads to shorter introductions, clearer structure, more practical examples, and a stronger focus on reducing cognitive friction.
+
+In other words:
+
+> **The goal is not simply to publish information. The goal is to design a reading experience that respects the limited attention of a busy B2B SaaS operator.**
+
+That perspective will shape the next sections on information architecture, post UI decisions, and the weekly operating workflow.
+
+---
+
 ### 8.2 Founder-led personal brand vs company-led educational content
 
 #### Author A — Dave Gerhardt
