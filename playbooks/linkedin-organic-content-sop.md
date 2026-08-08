@@ -1161,3 +1161,106 @@ These decisions reveal an important principle behind the entire playbook:
 > **The goal is not to imitate the habits of successful creators. The goal is to build a system that an ordinary B2B SaaS team can execute consistently for months without sacrificing clarity, credibility, or sustainability.**
 
 That distinction became one of the most important conclusions of the research process.
+
+---
+
+## 10. My Original Design Contribution
+
+The previous sections of this playbook are grounded in external research. This section is different: it describes an idea that emerged from **connecting the patterns across multiple experts**, but which I did **not** find presented explicitly in any of the sources I reviewed.
+
+---
+
+### 10.1 The Micro-Research Thread Framework
+
+#### The problem
+
+One recurring challenge for B2B SaaS teams is that **content ideation is often disconnected from audience learning**. Teams brainstorm topics internally, publish them, and only later discover whether the audience actually cares.
+
+During the research process, I noticed that the strongest creators consistently use **customer conversations as raw material**, but none of the sources described a lightweight operational system specifically designed to turn LinkedIn itself into a continuous research interface.
+
+---
+
+### 10.2 The idea
+
+Instead of publishing a fully polished educational post immediately, I propose a **two-stage content validation process**.
+
+#### Stage 1 — Publish a micro-research thread
+
+The post is intentionally short and exploratory:
+
+> “I’ve noticed that many SaaS founders say they’re getting more LinkedIn impressions than ever, but fewer meaningful conversations.
+>
+> I’m trying to understand whether the problem is:
+>
+> * weak positioning,
+> * generic educational content,
+> * or the absence of a clear point of view.
+>
+> Which one feels most familiar in your experience?”
+
+The goal is **not to teach**. The goal is to **collect language, objections, and patterns directly from the target audience**.
+
+---
+
+#### Stage 2 — Convert the responses into a high-signal post
+
+After 24–48 hours, the comments become research data. The follow-up post can then say:
+
+> “I asked SaaS founders why their LinkedIn content wasn’t generating conversations. The most common answer wasn’t ‘the algorithm.’ It was ‘our content sounds useful, but it doesn’t sound different.’ Here are the three patterns that appeared repeatedly…”
+
+At that point, the content is no longer based on internal assumptions; it is based on **fresh audience-generated evidence**.
+
+---
+
+### 10.3 Why I believe this could work
+
+This framework combines several proven principles from the research:
+
+* **Amanda Natividad:** start with audience value and curiosity (`research/linkedin-posts/amanda-natividad.md`).
+* **Katelyn Bourgoin:** use real customer language as the foundation for messaging (`research/linkedin-posts/katelyn-bourgoin.md`).
+* **Dave Gerhardt:** encourage conversation rather than one-way broadcasting (`research/linkedin-posts/dave-gerhardt.md`).
+* **Ross Simmonds:** treat each interaction as a reusable content asset (`research/linkedin-posts/ross-simmonds.md`).
+
+However, the **specific operational sequence — exploratory thread → comment mining → evidence-based follow-up post — was my own synthesis**, not a direct recommendation from any single expert.
+
+---
+
+### 10.4 UX Rationale
+
+From a UX perspective, this framework has an important advantage: it turns LinkedIn from a **publishing channel** into a **participatory research environment**.
+
+The audience is not just consuming content; they are helping shape the next piece of content. That creates three benefits:
+
+| Benefit               | Why it matters                                                                    |
+| --------------------- | --------------------------------------------------------------------------------- |
+| **Better language**   | Posts reflect the audience’s actual vocabulary                                    |
+| **Higher engagement** | People are more likely to engage with content that incorporates their perspective |
+| **Faster validation** | Weak assumptions are exposed before large amounts of content are produced         |
+
+This is essentially a **continuous discovery loop**, similar to how UX teams validate product assumptions through lightweight user research before committing to a full solution.
+
+---
+
+### 10.5 Example Workflow
+
+| Day           | Activity                                                         |
+| ------------- | ---------------------------------------------------------------- |
+| **Monday**    | Publish a micro-research thread                                  |
+| **Tuesday**   | Analyze comments and cluster recurring themes                    |
+| **Wednesday** | Publish a synthesized insight post                               |
+| **Thursday**  | Turn the strongest insight into a carousel or newsletter section |
+| **Friday**    | Document new audience language in the research backlog           |
+
+The entire process can be executed in **less than one hour of additional work per week**, making it realistic for a small SaaS team.
+
+---
+
+### 10.6 Why this contribution matters
+
+If I had to summarize this original idea in one sentence, it would be:
+
+> **Use LinkedIn not only to distribute expertise, but to continuously discover what expertise the audience is actually looking for.**
+
+That shift — from **content production** to **conversation-driven discovery** — is the most original contribution I am adding to this playbook beyond the expert research itself.
+
+---
