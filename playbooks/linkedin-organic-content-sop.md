@@ -347,6 +347,162 @@ In practice, I would use the founder as the **distribution engine** and April Du
 
 ---
 
+## 4. Information Architecture of the Content System
+
+After defining **who the content is designed for**, the next question is **how the information should be organized**. This is not only a marketing decision; it is an **information architecture problem**.
+
+A weak content system usually fails for one of two reasons:
+
+* every post talks about a different topic with no recognizable structure, or
+* the company repeats the same idea until the audience stops learning anything new.
+
+To avoid both extremes, I designed a **five-pillar content architecture** that balances positioning, education, credibility, and conversation. Each pillar exists because it supports a different stage of audience understanding.
+
+---
+
+### 4.1 Pillar 1 — Positioning
+
+**Purpose:** Help the audience understand what the company believes and why its approach is different.
+
+This pillar is heavily influenced by **April Dunford’s positioning framework**, which emphasizes that buyers need a clear mental model before they can evaluate a product (`research/linkedin-posts/april-dunford.md`).
+
+Typical topics include:
+
+* why a common industry assumption is wrong,
+* trade-offs between two approaches,
+* what problem the product is actually solving,
+* and how successful customers think differently from the broader market.
+
+**Example post angle:**
+
+> “Most SaaS companies think they have a lead-generation problem. In reality, they have a category-understanding problem.”
+
+This type of content does not sell the product directly; it **shapes the criteria by which the product will eventually be evaluated**.
+
+---
+
+### 4.2 Pillar 2 — Customer Pain Points
+
+**Purpose:** Demonstrate a deep understanding of the audience’s day-to-day frustrations.
+
+This pillar is strongly connected to **Katelyn Bourgoin’s buyer-psychology approach**, which focuses on real customer triggers, anxieties, and decision-making patterns (`research/linkedin-posts/katelyn-bourgoin.md`).
+
+The most effective pain-point content avoids vague statements such as “marketing is hard” and instead describes **specific operational moments**:
+
+* a founder rewriting the homepage for the fifth time,
+* a sales team unable to explain the product consistently,
+* or a marketer publishing content that receives impressions but no meaningful conversations.
+
+The UX principle behind this pillar is simple:
+
+> **Recognition creates attention faster than persuasion.**
+
+When readers recognize their own situation, they continue reading voluntarily.
+
+---
+
+### 4.3 Pillar 3 — Founder / Operator Lessons
+
+**Purpose:** Build trust through experience-based learning rather than abstract advice.
+
+This pillar is inspired by **Dave Gerhardt’s founder-led communication style** and **Devin Reed’s executive thought-leadership approach** (`research/linkedin-posts/dave-gerhardt.md`; `research/linkedin-posts/devin-reed.md`).
+
+Instead of saying:
+
+> “Companies should engage with their audience.”
+
+the content should say:
+
+> “We spent 30 days replying to every qualified comment within two hours, and the number of inbound conversations increased noticeably.”
+
+The goal is not to appear perfect. In fact, posts that include **mistakes, failed experiments, or unexpected outcomes** are often more credible because they reveal the reasoning process behind the decision.
+
+---
+
+### 4.4 Pillar 4 — Industry Observations
+
+**Purpose:** Position the company as an active participant in the broader B2B SaaS conversation.
+
+This pillar draws from **Chris Walker’s market-analysis style** and **Ross Simmonds’ emphasis on staying connected to distribution and industry trends** (`research/linkedin-posts/chris-walker.md`; `research/linkedin-posts/ross-simmonds.md`).
+
+Useful topics include:
+
+* changes in buyer behavior,
+* shifts in content consumption patterns,
+* AI-related changes in marketing workflows,
+* and emerging distribution opportunities across LinkedIn, newsletters, podcasts, or communities.
+
+The important distinction is that these posts should **interpret trends**, not simply report news. Readers can find the news elsewhere; they follow experts for the **meaning of the news**.
+
+---
+
+### 4.5 Pillar 5 — Case Studies and Evidence
+
+**Purpose:** Convert attention into credibility through observable proof.
+
+This pillar is influenced by the evidence-oriented aspects of **Gaetano DiNardi’s demand-generation work** and **Devin Reed’s content-system examples** (`research/linkedin-posts/gaetano-dinardi.md`; `research/linkedin-posts/devin-reed.md`).
+
+Evidence can include:
+
+* before/after metrics,
+* process breakdowns,
+* customer outcomes,
+* screenshots of experiments,
+* or documented workflow improvements.
+
+Even small-scale evidence is valuable if it is **specific and believable**. For an early-stage SaaS company, a detailed story about improving demo-to-trial conversion from 8% to 12% is often more persuasive than a generic claim about “driving massive growth.”
+
+---
+
+### 4.6 Why these five pillars were chosen
+
+I considered several alternative structures, including separating content into “Awareness / Consideration / Decision” funnel stages. I rejected that model because it tends to produce **internally organized content rather than user-organized content**.
+
+The five-pillar architecture was selected because it mirrors the way a LinkedIn audience gradually builds trust:
+
+| Audience question                | Content pillar             |
+| -------------------------------- | -------------------------- |
+| “What do they believe?”          | Positioning                |
+| “Do they understand my problem?” | Customer Pain Points       |
+| “Have they actually done this?”  | Founder / Operator Lessons |
+| “Do they understand the market?” | Industry Observations      |
+| “Can they prove it works?”       | Case Studies and Evidence  |
+
+This sequence creates a more natural progression from **attention → recognition → trust → authority → credibility**.
+
+---
+
+### 4.7 Recommended Weekly Distribution
+
+For a **4-post-per-week cadence**, I would distribute the pillars as follows:
+
+| Day       | Pillar                                 | Goal                              |
+| --------- | -------------------------------------- | --------------------------------- |
+| Monday    | Positioning                            | Differentiate                     |
+| Tuesday   | Customer Pain Points                   | Create recognition                |
+| Wednesday | Founder / Operator Lessons             | Build trust                       |
+| Thursday  | Industry Observation **or** Case Study | Demonstrate authority or evidence |
+
+This distribution intentionally avoids publishing two highly similar posts in a row, which helps maintain **cognitive variety** for repeat readers.
+
+---
+
+### The Architectural Principle Behind the System
+
+The most important insight from this section is that **content should be designed as a navigable system, not as a collection of isolated posts**.
+
+A reader who encounters multiple posts over several weeks should gradually learn:
+
+* what the company believes,
+* what problems it understands deeply,
+* how its operators think,
+* how it interprets the market,
+* and whether its ideas are supported by evidence.
+
+That cumulative learning effect is what transforms LinkedIn from a simple publishing channel into a **long-term trust-building interface for B2B SaaS growth**.
+
+---
+
 ### 8.3 Daily posting vs selective high-quality publishing
 
 #### Author A — Chris Walker
